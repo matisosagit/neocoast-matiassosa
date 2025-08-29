@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/neocoast-matiassosa/static/css/main.74c8a382.css",
+    "main.js": "/neocoast-matiassosa/static/js/main.c73c3420.js",
+    "static/js/453.0be9a579.chunk.js": "/neocoast-matiassosa/static/js/453.0be9a579.chunk.js",
+    "index.html": "/neocoast-matiassosa/index.html",
+    "main.74c8a382.css.map": "/neocoast-matiassosa/static/css/main.74c8a382.css.map",
+    "main.c73c3420.js.map": "/neocoast-matiassosa/static/js/main.c73c3420.js.map",
+    "453.0be9a579.chunk.js.map": "/neocoast-matiassosa/static/js/453.0be9a579.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.74c8a382.css",
+    "static/js/main.c73c3420.js"
+  ]
+}
