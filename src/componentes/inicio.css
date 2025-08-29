@@ -1,0 +1,122 @@
+.home{
+    display: flex;
+    position: relative;
+    min-height: 95vh;
+    min-width: 100vw;
+    height: fit-content;
+    font-family: 'Inter', sans-serif;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    justify-items: center;
+    color: #ffff;
+    flex-wrap: wrap;
+    flex-direction: column;
+    background-size: cover;
+    top: 0;
+    left: 0;
+    margin: 0;
+    gap: 1rem;
+    overflow: auto;
+}
+
+.home h1{
+    color: #ffff;
+    font-size: 4rem;
+    animation-duration: 1s;
+    animation-name: movimiento;
+}
+
+.home p{
+    font-size: 2rem;
+    letter-spacing: .17ch;
+}
+
+.textoneo{
+    font-weight: 400;
+    background-color: #1E40FF;
+    border-radius: 50px;
+    padding: 10px;
+}
+
+.listaBotones{
+    display: flex;
+    position: relative;
+    justify-items: center;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    list-style: none;
+    flex-direction: row;
+    text-decoration: none;
+    gap: 30px;
+    left: 0;
+    top: 0;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 0;
+}
+
+.linkboton{
+    text-decoration: none;
+    color: #ffff;
+    border-radius: 100px;
+    padding: 10px;
+    background-color: #1E40FF;
+    transform: scaleX(1);
+    transition: transform .35s;
+    display: inline-block;
+    overflow: hidden;
+}
+
+.linkboton span {
+    display: inline-block;
+    transform: scaleX(1);
+    transition: transform 0.35s;
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+    will-change: transform;
+}
+
+.linkboton:hover {
+    transform: scaleX(1.2);
+}
+
+.linkboton:hover span {
+    transform: scaleX(0.8333);
+}
+
+
+
+.textoneo2{
+    color: #fff;
+    font-weight: 600;
+}
+
+@keyframes movimiento{
+    from{
+        transform: translateY(200px);
+        opacity: .1;
+    }
+}
+
+@keyframes desvanecido{
+    from{
+        opacity: 0;
+    }
+}
+
+
+@media screen and (max-width: 700px) {
+    .home{
+        margin: 1.5rem 0 0 0;
+    }
+    .home h1{
+        font-size: larger;
+    }
+    
+    .home p{
+        font-size:small;
+        max-width: 400px;
+    }
+}
